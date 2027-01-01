@@ -1,0 +1,34 @@
+/* Black Whale v44: native-resolution portraits, neutral controls, offscreen culling. */
+#canvas .offscreen41,#canvas .offscreen41 *{visibility:hidden!important}
+#canvas{transform-origin:0 0}
+
+#viewport{overflow:hidden;touch-action:none;overscroll-behavior:contain}
+#canvas .frame,#canvas .frame .chip{transition:opacity .10s}
+#viewport.drag #canvas .frame,#viewport.drag #canvas .frame .chip{transition:none!important}
+#viewport.drag #canvas .route .road{filter:none!important}
+#viewport.drag #canvas .chip:hover{outline:none!important;box-shadow:none!important}
+#canvas .shelf .plans13 .plans11>div:last-child .shipdiagram11{height:390px!important;width:100%!important;max-height:100%}
+#canvas .shelf .plans13 .plans11>div:last-child{padding-bottom:0}
+html:not(.light30) body{color:#e8e8e8}
+html:not(.light30) body>nav,html:not(.light30) body.boardmode>nav{background:#19191b!important;border-color:#39393c!important;box-shadow:none!important}
+html:not(.light30) body>nav>button:not(#theme30):not(.active){color:#e8e8e8!important;background:transparent!important;border-color:transparent!important;box-shadow:none!important;font-weight:500}
+html:not(.light30) body>nav>button:not(.active):hover{background:#2c2c2f!important;color:#fff!important}
+html:not(.light30) body>nav>button.active:not(#theme30),html:not(.light30) body.boardmode>nav>button.active:not(#theme30){background:#e5c56d!important;color:#211e18!important;border:1px solid #e5c56d!important;border-radius:4px!important;box-shadow:none!important}
+html:not(.light30) body>nav>button.active:not(#theme30):hover{background:#efd48c!important}
+html:not(.light30) #bar{background:#202022!important;border-color:#3a3a3d!important}
+html:not(.light30) #bar button,html:not(.light30) #bar select,html:not(.light30) #bar #detail8{background:#28282b!important;color:#e5e5e6!important;border-color:#454548!important;box-shadow:none!important;font-weight:500}
+html:not(.light30) #bar button:hover,html:not(.light30) #bar select:hover{background:#353538!important;color:#fff!important;border-color:#66666a!important}
+html:not(.light30) #bar #zoomB{color:#e8e8e8!important;background:transparent!important}
+html:not(.light30) .zoomgroup8{border-color:#454548}
+html:not(.light30) #decknav33,html:not(.light30) #app21 .bar21{background:#202022!important;border-color:#39393c!important}
+html:not(.light30) #decknav33 .deckTab33,html:not(.light30) body.timeline27 .days7 a:not(.banquet30),html:not(.light30) #app21 :is(button,input,select){background-color:#29292c!important;color:#e7e7e8!important;border-color:#454548!important;box-shadow:none!important;font-weight:500}
+html:not(.light30) #decknav33 .deckTab33:hover,html:not(.light30) body.timeline27 .days7 a:not(.banquet30):hover,html:not(.light30) #app21 :is(button:hover,button:focus-visible){background-color:#353538!important;color:#fff!important;border-color:#656569!important}
+html:not(.light30) #decknav33 .deckTab33[aria-selected=true],html:not(.light30) body.timeline27 .days7 a:not(.banquet30).on,html:not(.light30) #app21 button.on{background:#e5c56d!important;color:#211e18!important;border-color:#e5c56d!important}
+html:not(.light30) #app21 .rankrow24{border-left-color:var(--rank24)!important}
+html:not(.light30) #app21 .muted21,html:not(.light30) #app21 .bar21.muted21{color:#bfc0c1!important}
+html:not(.light30) #app21 .tools21 button{background:#29292ce8!important}
+html:not(.light30) :is(#bar,#decknav33,#app21,body>nav) :is(button,select):focus-visible{outline:2px solid #e5c56d!important;outline-offset:2px}
+@media(max-width:850px){body.boardmode main{min-height:0;display:flex;flex-direction:column;flex:1 1 0}body.boardmode #out{min-height:0;flex:1 1 0}#viewport{flex:1 1 0;min-height:120px}#bar{flex:0 0 auto;overflow-x:auto;flex-wrap:nowrap}#bar button,#bar select{flex-shrink:0}}
+@media(prefers-reduced-motion:reduce){#canvas *{transition:none!important}}
+
+#canvas,#canvas .face{backface-visibility:visible!important} #canvas .face{image-rendering:auto!important}
