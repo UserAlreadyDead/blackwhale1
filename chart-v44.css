@@ -32,3 +32,7 @@ html:not(.light30) :is(#bar,#decknav33,#app21,body>nav) :is(button,select):focus
 @media(prefers-reduced-motion:reduce){#canvas *{transition:none!important}}
 
 #canvas,#canvas .face{backface-visibility:visible!important} #canvas .face{image-rendering:auto!important}
+
+/* Keep the right-side actions visible on ordinary laptop screens. */
+@media(max-width:1600px){#bar small{display:none!important}}
+@media(max-width:1150px){#bar .bwAction43{width:34px;min-width:34px;padding:5px}#bar .bwAction43>span{display:none}}
